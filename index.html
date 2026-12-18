@@ -47,6 +47,16 @@ input[type=range]{width:100%;height:44px;cursor:pointer;accent-color:var(--blue)
 .small{font: .94rem/1.5 var(--sans);color:var(--muted)}.story .small{margin:1rem 0 0}output{display:block}footer{border-top:2px solid var(--navy);padding:1.5rem 0 3rem}footer a{font-weight:600;line-height:2.75}
 @media(max-width:54rem){.hero{display:block}.art{margin-top:1.5rem;max-width:21rem}figure{margin-inline:0;padding:1.1rem}h1{font-size:clamp(2.26rem,7.8vw,3.75rem)}.brand{font-size:1.6rem}.mast{gap:.5rem}.mast button{padding-inline:.65rem}.mast button svg{display:none}}
 @media print{body{width:100%;color:#000}button,#control,.mast button,#manual,.art{display:none}.hero{display:block}figure{break-inside:avoid;margin-inline:0;print-color-adjust:exact}h1{font-size:28pt}.story{font-size:12pt}h2{break-after:avoid}}
+.report-link{display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:center;width:100%;color:var(--text);font:1rem/1.5 system-ui,"Segoe UI",sans-serif;text-decoration:none;break-inside:avoid}
+.report-link img{display:block;width:100%;max-width:600px;height:auto;margin:auto}
+.report-link h2{color:var(--navy);font:bold clamp(1.7rem,2.65vw,2.25rem)/1.13 Georgia,serif;letter-spacing:-.03em;text-wrap:balance;margin:.65rem 0 1rem}
+.report-link p{margin:0;text-wrap:pretty}
+.report-link .read{display:inline-block;margin-top:1rem;font-weight:650;color:var(--blue);text-decoration:underline;text-underline-offset:.2em}
+.report-link:hover .read{text-decoration-thickness:2px}
+@media(max-width:72rem){.report-link{grid-template-columns:minmax(0,55fr) minmax(0,45fr)}}
+@media(max-width:54rem){.report-link{grid-template-columns:minmax(0,1fr);max-width:600px;margin-inline:auto;gap:1.2rem}}
+@media print{.report-link{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+footer{padding-top:2rem;row-gap:1.5rem}
 </style>
 </head>
 <body>
@@ -127,7 +137,17 @@ input[type=range]{width:100%;height:44px;cursor:pointer;accent-color:var(--blue)
 <p>Antes de firmar la reforma, pediría a Hacienda una tabla con 17 filas, una por comunidad, y una columna por cada año de transición. Al pie, la aportación del Estado y de dónde saldrá el dinero. Publicaría esa tabla el mismo día que el acuerdo.</p>
 <p>Si la Generalitat solo puede contar con 701 millones, esa es la cifra que llevaría a las Cortes. Y a quien anuncie los 1.471 le pediría que me enseñara en qué partida del presupuesto están los otros 770.</p>
 </div></article></main>
-<footer><a href="https://nauscopio.blogspot.com/p/espana-como-reducir-la-brecha-de.html">Leer el informe completo y consultar los cálculos</a><a href="#copy" id="toplink" hidden>Volver al inicio</a></footer>
+<footer>
+<a class="report-link" href="https://nauscopio.blogspot.com/p/espana-como-reducir-la-brecha-de.html" aria-labelledby="report-title">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBWIlXl_1GaQxc1nWqjaN0oGhWYfPyWDZ5EgAHQKDsuQosRDt3YFGgxD31TsPGST0mcft1KWxtkyTQUjMuhZXHerExhtIx6pT2xo4lDVcxC8CmnaMSAEjtpEf8sDV37Zb2aDDJmNnBTIAWVWtT2WBUysQV2yMSemRGBGa5tjRaHPWAt1pj2UGWKA/s1600/Financiacion-ES-600.jpg" alt="En la simulación, la brecha entre el País Vasco y Madrid pasa de 2.282 a 570,50 euros por habitante ajustado." width="600" height="338" loading="lazy" decoding="async">
+<div>
+<p class="tag">Informe · España</p>
+<h2 id="report-title">Cómo reducir la brecha de financiación entre comunidades autónomas</h2>
+<p>¿Cuánto ganaría o cedería cada comunidad si se redujera en tres cuartas partes su distancia respecto a la media? Consulta las cifras de las 17 autonomías y compara los plazos de la reforma.</p>
+<span class="read">Leer el informe y consultar los cálculos</span>
+</div>
+</a>
+<a href="#copy" id="toplink" hidden>Volver al inicio</a></footer>
 <script>
 (function(){
 'use strict';
